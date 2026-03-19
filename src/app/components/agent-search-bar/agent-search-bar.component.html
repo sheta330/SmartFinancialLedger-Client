@@ -1,0 +1,27 @@
+<section class="erp-card">
+  <form
+    class="flex items-center gap-3"
+    (submit)="onSubmit(); $event.preventDefault()"
+    aria-label="Search and run report"
+  >
+    <div class="flex-1">
+      <div class="erp-label mb-1">Ask the dashboard</div>
+      <input
+        type="text"
+        class="erp-input w-full"
+        placeholder="e.g., Show sales for March with overdue collections"
+        [value]="promptText"
+        (input)="promptText = ($any($event.target).value)"
+      />
+    </div>
+
+    <button
+      type="submit"
+      class="rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800 shadow-erp disabled:opacity-50"
+      [disabled]="!promptText.trim()"
+    >
+      Run
+    </button>
+  </form>
+</section>
+

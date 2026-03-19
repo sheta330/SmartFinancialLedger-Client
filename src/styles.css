@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+@layer components {
+  .erp-card {
+    @apply rounded-xl bg-white border border-slate-200 shadow-erp px-4 py-3;
+  }
+
+  .erp-input {
+    @apply rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-erp;
+  }
+
+  .erp-label {
+    @apply text-xs font-medium text-slate-700;
+  }
+}
